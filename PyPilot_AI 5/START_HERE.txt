@@ -1,0 +1,14 @@
+PYPILOT AI - START HERE
+
+1. Extract this ZIP file.
+2. Open the PyPilot_AI folder in VS Code.
+3. Open a terminal in the project folder.
+4. Follow the Setup section in README.md.
+
+IMPORTANT:
+- PyPilot runs on a LOCAL Ollama model. No OpenAI/API key is needed.
+- Install and start Ollama, then run: ollama pull qwen2.5-coder:3b
+- Install and start Docker Desktop before running tests.
+- Never share or commit your .env file (it may hold a GitHub token).
+- GitHub upload is optional. Get generation and Docker tests working first.
+- Run the project's own checks any time with: python -m pytest tests
